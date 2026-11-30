@@ -37,12 +37,14 @@ const skillGroups = [
     'WordPress',
     'REST API integration',
     'VS Code',
-    'Supabase Database',
+    'Supabase',
+    'PostgreSQL',
+    'Database workflows',
     'Payment Integration',
     'Razorpay',
   ],
 },
-  { title: 'Emerging technologies', icon: Sparkles, skills: ['Generative AI', 'Prompt engineering', 'AI-assisted development', 'Google Stitch'] },
+  { title: 'AI & integrations', icon: Sparkles, skills: ['OpenAI API integration', 'AI-powered interfaces', 'AI agent workflows', 'Generative AI', 'Prompt engineering', 'AI-assisted development', 'Google Stitch'] },
 ];
 const assetPrefix =
   process.env.NODE_ENV === "production" ? "/sweta.ui" : "";
@@ -73,6 +75,18 @@ const projects = [
   },
   {
     number: '03',
+    name: 'CarePilot AI',
+    type: 'AI-powered healthcare assistant · Next.js',
+    description:
+      'An AI-enabled healthcare experience exploring conversational workflows and OpenAI integration, with a focus on clear, user-friendly response presentation and practical frontend interactions.',
+    tags: ['Next.js', 'React', 'OpenAI API', 'AI Integration'],
+    status: 'In development',
+    tone: 'blue',
+    href: 'https://github.com/sweta91',
+    image: `${assetPrefix}/images/care-ai.png`,
+  },
+  {
+    number: '04',
     name: 'Personal portfolio',
     type: 'Personal brand · Web',
     description:
@@ -170,12 +184,14 @@ export default function Portfolio() {
     <p><i>05</i> &nbsp;specialization: [</p>
     <p><i>06</i> &nbsp;&nbsp;<b>&apos;React&apos;</b>, <b>&apos;Next.js&apos;</b>,</p>
     <p><i>07</i> &nbsp;&nbsp;<b>&apos;JavaScript&apos;</b>, <b>&apos;TypeScript&apos;</b>,</p>
-    <p><i>08</i> &nbsp;&nbsp;<b>&apos;UI Engineering&apos;</b>,</p>
-    <p><i>09</i> &nbsp;&nbsp;<b>&apos;Responsive Design&apos;</b></p>
-    <p><i>10</i> &nbsp;],</p>
-    <p><i>11</i> &nbsp;currentlyBuilding: <b>&apos;Pulseboard&apos;</b></p>
-    <p><i>12</i> {'}'}</p>
-    <p className="code-cursor"><i>13</i> <span /></p>
+    <p><i>08</i> &nbsp;&nbsp;<b>&apos;OpenAI API&apos;</b>,</p>
+    <p><i>09</i> &nbsp;&nbsp;<b>&apos;AI Integration&apos;</b>,</p>
+    <p><i>10</i> &nbsp;&nbsp;<b>&apos;UI Engineering&apos;</b>,</p>
+    <p><i>11</i> &nbsp;&nbsp;<b>&apos;Responsive Design&apos;</b></p>
+    <p><i>12</i> &nbsp;],</p>
+    <p><i>13</i> &nbsp;currentlyBuilding: <b>&apos;CarePilot AI&apos;</b></p>
+    <p><i>14</i> {'}'}</p>
+    <p className="code-cursor"><i>15</i> <span /></p>
   </div>
 </div>
 
@@ -191,7 +207,7 @@ export default function Portfolio() {
           {t("I sit at the intersection of ")}
           <span className="accent">{t("clean code")}</span>, 
           {t("thoughtful UX and the details that make a product feel effortless.")}</p>
-          </div><div className="about-detail"><p>{t("I’m a Senior UI Developer with over a decade of experience creating accessible, responsive and scalable interfaces. I enjoy collaborating with design and product teams, solving real user problems and bringing thoughtful visual systems to life.")}</p><p>{t("My work blends strong frontend fundamentals with modern React and Next.js development, practical UI/UX thinking and a continuous curiosity for emerging tools.")}</p><div className="about-links"><a href="https://github.com/sweta91" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14}/></a><a href="https://www.linkedin.com/in/sweta-patil-a5711a69/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14}/></a></div></div></div>
+          </div><div className="about-detail"><p>{t("I’m a Senior UI Developer with over a decade of experience creating accessible, responsive and scalable interfaces. I enjoy collaborating with design and product teams, solving real user problems and bringing thoughtful visual systems to life.")}</p><p>{t("My work blends strong frontend fundamentals with React and Next.js development, practical UI/UX thinking, hands-on OpenAI API integration, AI-powered application workflows and a continuous curiosity for emerging tools.")}</p><div className="about-links"><a href="https://github.com/sweta91" target="_blank" rel="noreferrer">GitHub <ArrowUpRight size={14}/></a><a href="https://www.linkedin.com/in/sweta-patil-a5711a69/" target="_blank" rel="noreferrer">LinkedIn <ArrowUpRight size={14}/></a></div></div></div>
       </section>
 
       <section className="section section-alt" id="experience"><div className="wrap"><div className="section-heading row-heading"><div><p className="eyebrow">{t("02 / THE JOURNEY")}</p><h2>{t("Experience &")}<br/><span className="muted">{t("impact.")}</span></h2></div><p className="heading-note">{t("A decade of turning requirements into reliable, human-friendly interfaces.")}</p></div><div className="timeline">{experience.map((item, i) => <div className="timeline-item" key={item.role}><div className="timeline-marker">0{i+1}</div><div className="timeline-main"><div className="timeline-top"><h3>{t(item.role)}</h3><span>{item.period}</span></div><p>{t(item.description)}</p></div><BriefcaseBusiness className="timeline-icon" size={22}/></div>)}</div></div></section>
@@ -280,7 +296,7 @@ export default function Portfolio() {
         <span className="muted">{t("the code fresh.")}</span>
       </h2>
       <p>
-       {t("Continuously growing across modern frontend architecture, React, Next.js, Generative AI and Scrum fundamentals.")}
+       {t("Continuously growing across modern frontend architecture, React, Next.js, OpenAI integration, AI application workflows and Scrum fundamentals.")}
       </p>
     </div>
 
