@@ -1599,3 +1599,8 @@ button {
 .language-switcher:hover .language-chevron {
   transform: translateY(2px);
 }
+
+.project-preview-image
+{
+    width: 100%;
+}

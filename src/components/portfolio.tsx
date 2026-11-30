@@ -44,11 +44,45 @@ const skillGroups = [
 },
   { title: 'Emerging technologies', icon: Sparkles, skills: ['Generative AI', 'Prompt engineering', 'AI-assisted development', 'Google Stitch'] },
 ];
-
+const assetPrefix =
+  process.env.NODE_ENV === "production" ? "/sweta.ui" : "";
 const projects = [
-  { number: '01', name: 'Pulseboard', type: 'SaaS analytics dashboard · Next.js', description: 'A functional SaaS analytics dashboard featuring revenue insights, KPI comparisons, customer management, transaction tracking and date filters. Integrated with Supabase and PostgreSQL.', tags: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL'], status: 'Live', tone: 'teal', href: 'https://pulse-dashboard-saas.vercel.app/' },
-  { number: '02', name: 'MediBook', type: 'Healthcare · Next.js', description: 'A healthcare appointment platform concept with doctor discovery, specialty filters, doctor profiles and appointment booking flows.', tags: ['Next.js', 'React', 'TypeScript', 'SCSS'], status: 'In development', tone: 'blue', href: 'https://medibook-healthcare-platform.vercel.app/' },
-  { number: '03', name: 'Personal portfolio', type: 'Personal brand · Web', description: 'A portfolio focused on frontend engineering, UI craft, selected work and professional experience.', tags: ['React', 'Next.js', 'UI design'], status: 'Redesigning', tone: 'teal', href: 'https://sweta91.github.io/sweta.ui/' },
+  {
+    number: '01',
+    name: 'Pulseboard',
+    type: 'SaaS analytics dashboard · Next.js',
+    description:
+      'A functional SaaS analytics dashboard featuring revenue insights, KPI comparisons, customer management, transaction tracking and date filters. Integrated with Supabase and PostgreSQL.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Supabase', 'PostgreSQL'],
+    status: 'Live',
+    tone: 'teal',
+    href: 'https://pulse-dashboard-saas.vercel.app/',
+    image: `${assetPrefix}/images/pulsesaas.png`,
+  },
+  {
+    number: '02',
+    name: 'MediBook',
+    type: 'Healthcare · Next.js',
+    description:
+      'A healthcare appointment platform concept with doctor discovery, specialty filters, doctor profiles and appointment booking flows.',
+    tags: ['Next.js', 'React', 'TypeScript', 'SCSS'],
+    status: 'In development',
+    tone: 'blue',
+    href: 'https://medibook-healthcare-platform.vercel.app/',
+    image: '/images/medibook.png',
+  },
+  {
+    number: '03',
+    name: 'Personal portfolio',
+    type: 'Personal brand · Web',
+    description:
+      'A portfolio focused on frontend engineering, UI craft, selected work and professional experience.',
+    tags: ['React', 'Next.js', 'UI design'],
+    status: 'Redesigning',
+    tone: 'teal',
+    href: 'https://sweta91.github.io/sweta.ui/',
+    image: `${assetPrefix}/images/portfolio.png`,
+  },
 ];
 
 const experience = [
@@ -152,7 +186,77 @@ export default function Portfolio() {
 
       <section className="section wrap" id="skills"><div className="section-heading row-heading"><div><p className="eyebrow">{t("03 / MY TOOLKIT")}</p><h2>{t("Tools I use to")}<br/><span className="muted">{t("make it happen.")}</span></h2></div><p className="heading-note">{t("A practical mix of frontend foundations, modern frameworks and design sensibility.")}</p></div><div className="skills-grid">{skillGroups.map(group => { const Icon = group.icon; return <article className="skill-card" key={group.title}><div className="skill-card-top"><span className="skill-icon"><Icon size={19}/></span><span className="skill-count">{String(group.skills.length).padStart(2,'0')} {t("SKILLS")}</span></div><h3>{t(group.title)}</h3><div className="skill-tags">{group.skills.map(skill => <span key={skill}>{skill}</span>)}</div></article>})}</div></section>
 
-      <section className="section section-alt" id="work"><div className="wrap"><div className="section-heading row-heading"><div><p className="eyebrow">{t("04 / SELECTED WORK")}</p><h2>{t("Some things I’ve")}<br/><span className="muted">{t("been building.")}</span></h2></div><p className="heading-note">{t("A selection of hands-on projects that show my approach to product UI and frontend development.")}</p></div><div className="projects-grid">{projects.map(project => <article className={`project-card ${project.tone}`} key={project.number}><div className="project-art"><span className="project-number">/{project.number}</span><div className="art-orbit art-orbit-one"/><div className="art-orbit art-orbit-two"/><div className="art-window"><div className="art-window-head"><span/><span/><span/></div><div className="art-window-body"><div className="art-sidebar"/><div className="art-content"><div/><div/><div/><div/></div></div></div><span className="project-status">{t(project.status)}</span></div><div className="project-info"><p className="project-type">{t(project.type)}</p><div className="project-title-row"><h3>{project.name}</h3><a href={project.href} target="_blank" rel="noreferrer" aria-label={`Open ${project.name}`}><ArrowUpRight size={19}/></a></div><p className="project-description">{t(project.description)}</p><div className="project-tags">{project.tags.map(tag => <span key={tag}>{tag}</span>)}</div></div></article>)}</div></div></section>
+      <section className="section section-alt" id="work">
+  <div className="wrap">
+    <div className="section-heading row-heading">
+      <div>
+        <p className="eyebrow">{t("04 / SELECTED WORK")}</p>
+        <h2>
+          {t("Some things I")}
+          <br />
+          <span className="muted">{t("been building.")}</span>
+        </h2>
+      </div>
+
+      <p className="heading-note">
+        {t("A selection of hands-on projects that show my approach to product UI and frontend development.")}
+      </p>
+    </div>
+
+    <div className="projects-grid">
+      {projects.map((project) => (
+        <article
+          className={`project-card ${project.tone}`}
+          key={project.number}
+        >
+          {/* Project Preview Image */}
+          <div className="project-art">
+            <span className="project-number">/{project.number}</span>
+
+            <img
+              src={project.image}
+              alt={`${project.name} project preview`}
+              className="project-preview-image"
+              loading="lazy"
+            />
+
+            <span className="project-status">
+              {t(project.status)}
+            </span>
+          </div>
+
+          {/* Project Details */}
+          <div className="project-info">
+            <p className="project-type">{t(project.type)}</p>
+
+            <div className="project-title-row">
+              <h3>{project.name}</h3>
+
+              <a
+                href={project.href}
+                target="_blank"
+                rel="noreferrer"
+                aria-label={`Open ${project.name}`}
+              >
+                <ArrowUpRight size={19} />
+              </a>
+            </div>
+
+            <p className="project-description">
+              {t(project.description)}
+            </p>
+
+            <div className="project-tags">
+              {project.tags.map((tag) => (
+                <span key={tag}>{tag}</span>
+              ))}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
 
     
 <section className="section wrap" id="learning">
