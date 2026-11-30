@@ -86,7 +86,11 @@ const projects = [
 ];
 
 const experience = [
-  { role: 'Senior UI Developer / Frontend Engineer', period: '10+ years of experience', description: 'Building responsive, scalable web interfaces; translating product requirements and design systems into polished user experiences. Add your exact employers, titles and dates here.' },
+  {
+    role: 'Senior UI Developer / Frontend Engineer',
+    period: '10+ years of experience',
+    description: 'Creating responsive, scalable web interfaces and translating product requirements and design systems into polished user experiences. Focused on frontend engineering, UI quality, usability and maintainable components.',
+  },
 ];
 
 export default function Portfolio() {
@@ -102,12 +106,19 @@ export default function Portfolio() {
   };
   const t = (text: string) => translate(language, text);
   const closeMenu = () => setMenuOpen(false);
+
   return (
     <main>
-      <div className="ambient ambient-one"/><div className="ambient ambient-two"/>
+      <div className="ambient ambient-one" />
+      <div className="ambient ambient-two" />
       <header className="topbar wrap">
-        <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark">S</span><span>SWETA<span className="muted">.PATIL</span></span></a>
-        <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>{menuOpen ? <X/> : <Menu/>}</button>
+        <a className="brand" href="#home" onClick={closeMenu}>
+          <span className="brand-mark">S</span>
+          <span>SWETA<span className="muted">.PATIL</span></span>
+        </a>
+        <button className="menu-toggle" aria-label="Toggle navigation" onClick={() => setMenuOpen(!menuOpen)}>
+          {menuOpen ? <X /> : <Menu />}
+        </button>
         <nav className={menuOpen ? 'nav nav-open' : 'nav'}>
   {['About','Experience','Skills','Work','Contact'].map(item => (
     <a
@@ -139,6 +150,7 @@ export default function Portfolio() {
           <div className="hero-actions"><a className="button button-primary" href="#work">{t("Explore my work")} <ArrowUpRight size={17}/></a><a className="button button-ghost" href="#contact">{t("Get in touch")} <ArrowDownRight size={17}/></a></div>
           <div className="hero-meta"><span><b>10+</b> {t("years building for the web")}</span><span className="meta-divider"/><span><b>UI × Engineering</b> {t("my sweet spot")}</span></div>
         </div>
+
         <div className="hero-visual" aria-label="Decorative frontend engineering graphic">
           <div className="orbit orbit-a"/><div className="orbit orbit-b"/><div className="orbit orbit-c"/>
 
