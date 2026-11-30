@@ -69,7 +69,7 @@ const projects = [
     status: 'In development',
     tone: 'blue',
     href: 'https://medibook-healthcare-platform.vercel.app/',
-    image: '/images/medibook.png',
+    image:  `${assetPrefix}/images/medibook.png`,
   },
   {
     number: '03',
