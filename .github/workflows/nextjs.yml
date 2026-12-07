@@ -1,10 +1,13 @@
-
-name: Deploy Portfolio to GitHub Pages
+name: Deploy theme-switcher Portfolio
 
 on:
   push:
     branches:
       - feature/theme-switcher
+
+  pull_request:
+    branches:
+      - main
 
   workflow_dispatch:
 
