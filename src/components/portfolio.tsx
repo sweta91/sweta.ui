@@ -82,11 +82,23 @@ const projects = [
     tags: ['Next.js', 'React', 'OpenAI API', 'AI Integration'],
     status: 'In development',
     tone: 'blue',
-    href: 'https://github.com/sweta91',
+    href: 'https://carepilot-ai-ten.vercel.app/',
     image: `${assetPrefix}/images/care-ai.png`,
   },
   {
     number: '04',
+    name: 'NEXORA 2027',
+    type: 'Technology conference · Event website',
+    description:
+      'A fictional technology conference website concept featuring original event branding, speaker and agenda content, venue information, event imagery and a demo registration experience.',
+    tags: ['Next.js', 'React', 'TypeScript', 'SCSS', 'Event UI'],
+    status: 'Live demo',
+    tone: 'blue',
+    href: 'https://nexora-ai-2027.vercel.app/',
+    image: `${assetPrefix}/images/nexora.png`,
+  },
+  {
+    number: '05',
     name: 'Personal portfolio',
     type: 'Personal brand · Web',
     description:
@@ -243,7 +255,7 @@ export default function Portfolio() {
 
             <img
               src={project.image}
-              alt={`${project.name} project preview`}
+              alt={`${t(project.name)} project preview`}
               className="project-preview-image"
               loading="lazy"
             />
@@ -258,13 +270,13 @@ export default function Portfolio() {
             <p className="project-type">{t(project.type)}</p>
 
             <div className="project-title-row">
-              <h3>{project.name}</h3>
+              <h3>{t(project.name)}</h3>
 
               <a
                 href={project.href}
                 target="_blank"
                 rel="noreferrer"
-                aria-label={`Open ${project.name}`}
+                aria-label={`${t("Open")} ${t(project.name)}`}
               >
                 <ArrowUpRight size={19} />
               </a>
@@ -276,7 +288,7 @@ export default function Portfolio() {
 
             <div className="project-tags">
               {project.tags.map((tag) => (
-                <span key={tag}>{tag}</span>
+                <span key={tag}>{t(tag)}</span>
               ))}
             </div>
           </div>
