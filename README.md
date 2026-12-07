@@ -3,7 +3,7 @@
 Premium light-theme portfolio built with Next.js App Router, React, TypeScript and custom CSS.
 
 ## Personal links
-- Email: swetapatil1991@gmail.com
+- Email: swetapatil.work@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sweta-patil-a5711a69/
 - GitHub: https://github.com/sweta91
 - Behance: https://www.behance.net/swetapatil
