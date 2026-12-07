@@ -157,7 +157,7 @@ export default function Portfolio() {
   ))}
    <ThemeSwitcher />
    <LanguageSwitcher language={language} onChange={changeLanguage} />
-  <a className="nav-cta" href="mailto:swetapatil1991@gmail.com">
+  <a className="nav-cta" href="mailto:swetapatil.work@gmail.com">
     {t("Let's talk")} <ArrowUpRight size={15}/>
   </a>
 </nav>
@@ -357,7 +357,7 @@ export default function Portfolio() {
 
     <a
       className="button button-primary contact-button"
-      href="mailto:swetapatil1991@gmail.com"
+      href="mailto:swetapatil.work@gmail.com"
     >
       {t("Say hello")} <ArrowUpRight size={17} />
     </a>
@@ -407,7 +407,7 @@ export default function Portfolio() {
         </a>
 
         <a
-          href="mailto:swetapatil1991@gmail.com"
+          href="mailto:swetapatil.work@gmail.com"
           aria-label="Email"
           title="Email"
         >
