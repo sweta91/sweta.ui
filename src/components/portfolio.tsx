@@ -188,23 +188,32 @@ export default function Portfolio() {
     <small>sweta.tsx</small>
   </div>
 
-  <div className="code-content">
-    <p><i>01</i> <em>const</em> developer = {'{'}</p>
-    <p><i>02</i> &nbsp;name: <b>&apos;Sweta Patil&apos;</b>,</p>
-    <p><i>03</i> &nbsp;role: <b>&apos;Senior Frontend Engineer&apos;</b>,</p>
-    <p><i>04</i> &nbsp;experience: <b>&apos;10+ years&apos;</b>,</p>
-    <p><i>05</i> &nbsp;specialization: [</p>
-    <p><i>06</i> &nbsp;&nbsp;<b>&apos;React&apos;</b>, <b>&apos;Next.js&apos;</b>,</p>
-    <p><i>07</i> &nbsp;&nbsp;<b>&apos;JavaScript&apos;</b>, <b>&apos;TypeScript&apos;</b>,</p>
-    <p><i>08</i> &nbsp;&nbsp;<b>&apos;OpenAI API&apos;</b>,</p>
-    <p><i>09</i> &nbsp;&nbsp;<b>&apos;AI Integration&apos;</b>,</p>
-    <p><i>10</i> &nbsp;&nbsp;<b>&apos;UI Engineering&apos;</b>,</p>
-    <p><i>11</i> &nbsp;&nbsp;<b>&apos;Responsive Design&apos;</b></p>
-    <p><i>12</i> &nbsp;],</p>
-    <p><i>13</i> &nbsp;currentlyBuilding: <b>&apos;CarePilot AI&apos;</b></p>
-    <p><i>14</i> {'}'}</p>
-    <p className="code-cursor"><i>15</i> <span /></p>
-  </div>
+ 
+<div className="code-content">
+  <p><i>01</i> <em>const</em> developer = {'{'}</p>
+  <p><i>02</i> &nbsp;name: <b>&apos;Sweta Patil&apos;</b>,</p>
+  <p><i>03</i> &nbsp;role: <b className="skill-highlight">&apos;Senior Frontend Engineer&apos;</b>,</p>
+  <p><i>04</i> &nbsp;experience: <b className="skill-highlight">&apos;10+ years&apos;</b>,</p>
+  <p><i>05</i> &nbsp;coreSkills: [</p>
+  <p><i>06</i> &nbsp;&nbsp;<b className="skill-highlight">&apos;React.js&apos;</b>, <b className="skill-highlight">&apos;Next.js&apos;</b>,</p>
+  <p><i>07</i> &nbsp;&nbsp;<b className="skill-highlight">&apos;JavaScript&apos;</b>, <b className="skill-highlight">&apos;TypeScript&apos;</b>,</p>
+  <p><i>08</i> &nbsp;&nbsp;<b>&apos;HTML5&apos;</b>, <b>&apos;CSS3&apos;</b>, <b>&apos;SCSS&apos;</b>,</p>
+  <p><i>09</i> &nbsp;&nbsp;<b>&apos;Tailwind CSS&apos;</b>, <b>&apos;Ant Design&apos;</b>,</p>
+  <p><i>10</i> &nbsp;&nbsp;<b>&apos;Responsive UI&apos;</b>, <b>&apos;UI/UX Engineering&apos;</b>,</p>
+  <p><i>11</i> &nbsp;&nbsp;<b>&apos;Component Architecture&apos;</b>,</p>
+  <p><i>12</i> &nbsp;&nbsp;<b>&apos;REST API Integration&apos;</b>,</p>
+  <p><i>13</i> &nbsp;&nbsp;<b>&apos;Supabase&apos;</b>, <b>&apos;PostgreSQL&apos;</b>,</p>
+  <p><i>14</i> &nbsp;&nbsp;<b>&apos;Payment Integration&apos;</b>,</p>
+  <p><i>15</i> &nbsp;&nbsp;<b className="skill-highlight">&apos;OpenAI API&apos;</b>, <b className="skill-highlight">&apos;AI Integration&apos;</b>,</p>
+  <p><i>16</i> &nbsp;&nbsp;<b>&apos;Prompt Engineering&apos;</b>,</p>
+  <p><i>17</i> &nbsp;&nbsp;<b>&apos;Git&apos;</b>, <b>&apos;Figma&apos;</b>, <b>&apos;Performance Optimization&apos;</b></p>
+  <p><i>18</i> &nbsp;],</p>
+  <p><i>19</i> &nbsp;currentlyBuilding: <b className="skill-highlight">&apos;CarePilot AI&apos;</b>,</p>
+  <p><i>20</i> &nbsp;focus: <b>&apos;Scalable, user-first digital products&apos;</b></p>
+  <p><i>21</i> {'}'}</p>
+  <p className="code-cursor"><i>22</i> <span /></p>
+</div>
+
 </div>
 
           <div className="float-chip chip-react"><span>⚛</span> React</div><div className="float-chip chip-next">▲ Next.js</div><div className="float-chip chip-ui"><Palette size={15}/> UI craft</div>
